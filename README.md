@@ -22,7 +22,24 @@ Konversi: 1 mm = 15,46 px, 1 dp = 2,625 px, 14 mm = 216 px.
 | Skrining Riwayat Kesehatan | 5. Hasil Skrining | [Skrining-Riwayat-Kesehatan/5-Hasil-Skrining](Skrining-Riwayat-Kesehatan/5-Hasil-Skrining) |
 | Skrining Riwayat Kesehatan | 6. Review Jawaban | [Skrining-Riwayat-Kesehatan/6-Review-Jawaban](Skrining-Riwayat-Kesehatan/6-Review-Jawaban) |
 
-Beberapa halaman punya `JumlahElemenClickable.md` dan gambar bernomor jumlah elemen `clickable=true` (dibuat dari page source Appium). Daftar tindak lanjut ada di [catatan/TODO.md](catatan/TODO.md).
+Halaman yang diukur ulang punya `JumlahElemenClickable.md` dan gambar bernomor (gambar bantu buatan sendiri dari page source Appium, bukan screenshot Inspector asli).
+
+## Ringkasan jumlah elemen clickable
+
+Dihitung dari page source Appium (`clickable=true`), keadaan layar saat diukur 19 Des 2026.
+
+| Halaman | Jumlah clickable |
+|---|---|
+| Beranda | 26 |
+| Bottom Sheet | 4 |
+| Formulir Pendaftaran (halaman utama) | 9 |
+| Formulir Pendaftaran, keyboard terbuka | 7 |
+| Dropdown Peserta | 4 |
+| Dropdown Poli | 8 |
+| Dropdown Tanggal | 3 |
+| Review Jawaban | 2 |
+
+Belum ada: Dropdown Jadwal (jadwal tutup saat diukur, diulang Senin) dan Karcis Antrean. Lihat [catatan/TODO.md](catatan/TODO.md).
 
 ## Penamaan file
 
