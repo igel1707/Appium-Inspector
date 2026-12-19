@@ -1,0 +1,29 @@
+# Appium Inspector: bukti pengukuran Mobile JKN
+
+Screenshot Appium Inspector (aplikasi `app.bpjs.mobile`, layar 1080x2400 px) sebagai bukti ukuran dan atribut elemen untuk analisis checklist skripsi (tab 4.3).
+
+Konversi: 1 mm = 15,46 px, 1 dp = 2,625 px, 14 mm = 216 px.
+
+## Struktur
+
+| Fitur | Halaman | Folder |
+|---|---|---|
+| Pendaftaran Pelayanan | Karcis Antrean | [Pendaftaran-Pelayanan/Karcis-Antrean](Pendaftaran-Pelayanan/Karcis-Antrean) |
+| Pendaftaran Pelayanan | Menu Lainnya | [Pendaftaran-Pelayanan/Menu-Lainnya](Pendaftaran-Pelayanan/Menu-Lainnya) |
+| Info Peserta | Kepesertaan Terdaftar | [Info-Peserta/Kepesertaan](Info-Peserta/Kepesertaan) |
+| Info Peserta | Kartu Keluarga (KK) | [Info-Peserta/KK](Info-Peserta/KK) |
+| Skrining Riwayat Kesehatan | 1. Halaman Awal | [Skrining-Riwayat-Kesehatan/1-Halaman-Awal](Skrining-Riwayat-Kesehatan/1-Halaman-Awal) |
+| Skrining Riwayat Kesehatan | 2. Dialog Persetujuan | [Skrining-Riwayat-Kesehatan/2-Dialog-Persetujuan](Skrining-Riwayat-Kesehatan/2-Dialog-Persetujuan) |
+| Skrining Riwayat Kesehatan | 3. Data Diri | [Skrining-Riwayat-Kesehatan/3-Data-Diri](Skrining-Riwayat-Kesehatan/3-Data-Diri) |
+| Skrining Riwayat Kesehatan | 4. Formulir Skrining | [Skrining-Riwayat-Kesehatan/4-Formulir-Skrining](Skrining-Riwayat-Kesehatan/4-Formulir-Skrining) |
+| Skrining Riwayat Kesehatan | 5. Hasil Skrining | [Skrining-Riwayat-Kesehatan/5-Hasil-Skrining](Skrining-Riwayat-Kesehatan/5-Hasil-Skrining) |
+
+Catatan: foto Beranda, Bottom Sheet, Formulir Pendaftaran, dan Review Jawaban belum ada di repo ini.
+
+## Penamaan file
+
+`[Halaman]_[Kode]_[NomorUrut]_[Elemen]_[ukuran].jpg`
+
+Kode item checklist: B9 = tombol besar (>= 14 mm), B10 = antarmuka tap-only, D17 = tombol dekat tepi layar, D1/B4 = back button, dan seterusnya.
+
+Catatan tambahan ada di [catatan](catatan) dan di tiap folder halaman.

@@ -1,0 +1,13 @@
+# Formulir Skrining - ukuran terukur (2026-12-03)
+- Sebelumnya: 292x98 [70,2167][362,2265], jarak kiri 70 px
+- Dialog peringatan "Silakan menjawab seluruh pertanyaan..." : tombol OK 124x97 [889,480][1013,577], class Button clickable
+- Dialog Konfirmasi "Apakah Anda yakin simpan hasil skrining?": tombol Tidak 168x98 [632,571][800,669], class Button clickable
+- Simpan (hal 9): teks-dalam TextView 139x50 [837,2191][976,2241]; tombol induk BELUM terukur
+- Setuju: BELUM terukur (tidak boleh ditekan agar tidak submit)
+- Dialog konfirmasi muncul karena Selanjutnya/Simpan tertekan di hal 9; Tidak ditekan, tidak ada data tersimpan.
+- Setuju: 184x98 [829,571][1013,669] Button clickable (Select Elements mode, tidak ditekan)
+- Judul "Konfirmasi": 948x79 [65,272][1013,351]
+- Isi "Apakah Anda yakin simpan hasil skrining?": 948x68 [65,427][1013,495]
+- Container dialog (android.view.View/AlertDialog): 1032x478 [23,233][1055,711], margin kiri 23 px, kanan 25 px
+- Ikon X dialog: tidak terisolasi (tertutup judul), BELUM terukur
+- Simpan (hal 9) tombol induk: 205x98 [803,2167][1008,2265], id nextGenBtn, class View, jarak kanan 72 px
