@@ -8,6 +8,9 @@ Konversi: 1 mm = 15,46 px, 1 dp = 2,625 px, 14 mm = 216 px.
 
 | Fitur | Halaman | Folder |
 |---|---|---|
+| Pendaftaran Pelayanan | Beranda | [Pendaftaran-Pelayanan/Beranda](Pendaftaran-Pelayanan/Beranda) |
+| Pendaftaran Pelayanan | Bottom Sheet | [Pendaftaran-Pelayanan/Bottom-Sheet](Pendaftaran-Pelayanan/Bottom-Sheet) |
+| Pendaftaran Pelayanan | Formulir Pendaftaran (termasuk dropdown Peserta, Poli, Tanggal, keyboard terbuka) | [Pendaftaran-Pelayanan/Formulir-Pendaftaran](Pendaftaran-Pelayanan/Formulir-Pendaftaran) |
 | Pendaftaran Pelayanan | Karcis Antrean | [Pendaftaran-Pelayanan/Karcis-Antrean](Pendaftaran-Pelayanan/Karcis-Antrean) |
 | Pendaftaran Pelayanan | Menu Lainnya | [Pendaftaran-Pelayanan/Menu-Lainnya](Pendaftaran-Pelayanan/Menu-Lainnya) |
 | Info Peserta | Kepesertaan Terdaftar | [Info-Peserta/Kepesertaan](Info-Peserta/Kepesertaan) |
@@ -17,8 +20,9 @@ Konversi: 1 mm = 15,46 px, 1 dp = 2,625 px, 14 mm = 216 px.
 | Skrining Riwayat Kesehatan | 3. Data Diri | [Skrining-Riwayat-Kesehatan/3-Data-Diri](Skrining-Riwayat-Kesehatan/3-Data-Diri) |
 | Skrining Riwayat Kesehatan | 4. Formulir Skrining | [Skrining-Riwayat-Kesehatan/4-Formulir-Skrining](Skrining-Riwayat-Kesehatan/4-Formulir-Skrining) |
 | Skrining Riwayat Kesehatan | 5. Hasil Skrining | [Skrining-Riwayat-Kesehatan/5-Hasil-Skrining](Skrining-Riwayat-Kesehatan/5-Hasil-Skrining) |
+| Skrining Riwayat Kesehatan | 6. Review Jawaban | [Skrining-Riwayat-Kesehatan/6-Review-Jawaban](Skrining-Riwayat-Kesehatan/6-Review-Jawaban) |
 
-Catatan: foto Beranda, Bottom Sheet, Formulir Pendaftaran, dan Review Jawaban belum ada di repo ini.
+Beberapa halaman punya `JumlahElemenClickable.md` dan gambar bernomor jumlah elemen `clickable=true` (dibuat dari page source Appium). Daftar tindak lanjut ada di [catatan/TODO.md](catatan/TODO.md).
 
 ## Penamaan file
 
