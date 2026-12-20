@@ -10,7 +10,7 @@ Konversi: 1 mm = 15,46 px, 1 dp = 2,625 px, 14 mm = 216 px.
 |---|---|---|
 | Pendaftaran Pelayanan | Beranda | [Pendaftaran-Pelayanan/Beranda](Pendaftaran-Pelayanan/Beranda) |
 | Pendaftaran Pelayanan | Bottom Sheet | [Pendaftaran-Pelayanan/Bottom-Sheet](Pendaftaran-Pelayanan/Bottom-Sheet) |
-| Pendaftaran Pelayanan | Formulir Pendaftaran (termasuk dropdown Peserta, Poli, Tanggal, keyboard terbuka) | [Pendaftaran-Pelayanan/Formulir-Pendaftaran](Pendaftaran-Pelayanan/Formulir-Pendaftaran) |
+| Pendaftaran Pelayanan | Formulir Pendaftaran (termasuk dropdown Peserta, Poli, Tanggal, keyboard terbuka, dropdown Jadwal) | [Pendaftaran-Pelayanan/Formulir-Pendaftaran](Pendaftaran-Pelayanan/Formulir-Pendaftaran) |
 | Pendaftaran Pelayanan | Karcis Antrean | [Pendaftaran-Pelayanan/Karcis-Antrean](Pendaftaran-Pelayanan/Karcis-Antrean) |
 | Pendaftaran Pelayanan | Menu Lainnya | [Pendaftaran-Pelayanan/Menu-Lainnya](Pendaftaran-Pelayanan/Menu-Lainnya) |
 | Info Peserta | Kepesertaan Terdaftar | [Info-Peserta/Kepesertaan](Info-Peserta/Kepesertaan) |
@@ -37,9 +37,11 @@ Dihitung dari page source Appium (`clickable=true`), keadaan layar saat diukur 1
 | Dropdown Peserta | 4 |
 | Dropdown Poli | 8 |
 | Dropdown Tanggal | 3 |
+| Dropdown Jadwal (Daftar Tenaga Medis) | 4 |
+| Karcis Antrean (gabungan atas dan bawah) | 7 |
 | Review Jawaban | 2 |
 
-Belum ada: Dropdown Jadwal (jadwal tutup saat diukur, diulang Senin) dan Karcis Antrean. Lihat [catatan/TODO.md](catatan/TODO.md).
+Semua halaman yang direncanakan sudah punya hitungan. Lihat [catatan/TODO.md](catatan/TODO.md).
 
 ## Penamaan file
 
